@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:background="@drawable/lr40566b2ff003366">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="16dp">
+
+        <ImageView
+            android:id="@+id/ba_pengaturan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/backarrow"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pengaturan"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <!-- Profile Picture -->
+    <ImageView
+        android:id="@+id/pfp"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:src="@drawable/icon_profile"
+        android:layout_marginTop="20dp" />
+
+    <!-- Profile Name -->
+    <TextView
+        android:id="@+id/txt_namaprofile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Naufal"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp" />
+
+    <!-- Profile Email -->
+    <TextView
+        android:id="@+id/txt_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="naufal@gmail.com"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:layout_marginTop="4dp" />
+
+    <!-- Verification Status -->
+    <TextView
+        android:id="@+id/txt_verifikasi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sudah Terverifikasi"
+        android:textColor="#E4A42C"
+        android:gravity="center"
+        android:layout_marginTop="4dp" />
+
+    <!-- Account Details Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="30dp"
+        android:layout_marginTop="30dp">
+
+        <TextView
+            android:id="@+id/txt_judulpengaturanakun"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pengaturan Akun"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Name Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/img_akun"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/set_akun"/>
+
+            <Button
+                android:id="@+id/btn_akunsaya"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Akun Saya&#10;Keamanan Akun"
+                android:textAlignment="textStart"
+                android:background=""/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/img_keamanan"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/img_keamanan"/>
+
+            <Button
+                android:id="@+id/btn_keamanansaya"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Keamanan&#10;Kata Sandi, Email"
+                android:textAlignment="textStart"
+                android:background=""/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/img_pusatbantuan"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/img_bantuan"/>
+
+            <Button
+                android:id="@+id/btn_pusatbantuan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pusat Bantuan&#10;Temukan Jawaban Disini"
+                android:textAlignment="textStart"
+                android:background=""/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/img_tentang"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/img_info"/>
+
+            <Button
+                android:id="@+id/btn_tentang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Keamanan&#10;Kata Sandi, Email"
+                android:textAlignment="textStart"
+                android:background=""/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
